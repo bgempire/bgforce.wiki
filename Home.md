@@ -1,0 +1,1 @@
+Welcome to the BGForce wiki! Here you'll find definitions of the framework's features.
