@@ -1,0 +1,1 @@
+A estrutura de arquivos do BGForce possui um padrão conciso e otimizado para o uso com o Blender / UPBGE.
