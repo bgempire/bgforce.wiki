@@ -1,4 +1,7 @@
 # GUI
+
+![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-gui-00.jpg)
+
 O BGForce provê um poderoso sistema de interfaces de usuário altamente customizável. Esta seção visa detalhar o uso dessas funcionalidades.
 
 ## Conceito
