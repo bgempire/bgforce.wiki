@@ -1,0 +1,49 @@
+# GUI
+O BGForce provê um poderoso sistema de interfaces de usuário altamente customizável. Esta seção visa detalhar o uso dessas funcionalidades.
+
+## Conceito
+Os widgets de interface de usuário do BGForce são baseados no uso de bibliotecas do Blender (linked libraries). 
+Uma vez que os grupos dos widgets são instanciados no blend desejado é possível adicionar propriedades 
+para customizar o comportamento dos widgets. Existem vários widgets para diversos fins e com diversas opções disponíveis.
+
+## Como Usar
+Para utilizar um widget do BGForce:
+
+- Crie um novo arquivo blend na raiz do projeto (na mesma pasta em que está o arquivo `LibBgf.blend`)
+- Dentro deste blend selecione a opção `File` > `Link`
+  - Selecione o arquivo `LibBgf.blend`
+  - Selecione `Group`
+  - Selecione algum widget desejado
+  - Clique duas vezes ou no botão `Link from Library`
+
+Com isso será instanciado no blend atual o widget selecionado. Nesta instância é possível adicionar propriedades para 
+personalizar o widget de acordo com a necessidade.
+
+## Database
+Abaixo estão definidos os arquivos da database que permitem a personalização do sistema de GUI do BGForce.
+
+### `database/Gui.json`
+O arquivo `database/Gui.json` contém as definições de todos os widgets disponíveis, e pode ser personalizado para 
+definir os valores padrão dos widgets.
+
+### `database/Styles.json`
+O arquivo `database/Styles.json` contém definições de estilos personalizados. O conceito de estilos no BGForce é 
+semelhante ao conceito de classes em CSS, portanto vários widgets podem compartilhar um único estilo.
+
+#### Exemplo
+Cinco widgets de texto tem o objetivo de serem títulos, e devido a isso, eles terão tamanhos e cores diferentes 
+do padrão, mas semelhantes entre si. Neste caso:
+
+- Defina um estilo de título em `database/Styles.json`:
+
+```json
+"Título" : {
+    "LabelColor" : [1.0, 1.0, 0.0, 1.0],
+    "LabelSize" : 1.0,
+    "Justify" : "Center"
+}
+```
+
+- Adicione em todos os widgets de texto que deverão ter esse estilo uma propriedade com a classe criada:
+
+![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-gui-01.jpg)
