@@ -10,16 +10,29 @@ os arquivos de fontes existentes para alterar as fontes padrão das interfaces d
 
 # `lang`
 A pasta `lang` contém os arquivos de tradução usados pelos widgets com suporte a texto. O modelo dos arquivos de 
-tradução segue o padrão: `"PalavraChave" : "Tradução"`, onde a palavra chave deve ser existir e ser igual em todos 
+tradução segue o padrão: `"PalavraChave" : "Tradução"`, onde a palavra chave deve existir e ser igual em todos 
 os arquivos da pasta `lang` e a tradução deve conter o texto traduzido de fato.
 
 # `scripts`
 A pasta `scripts` contém os scripts da lógica de programação do jogo. Em geral o usuário está livre para adicionar seus 
-scripts customizados nesta pasta e alterar os scripts
+próprios scripts nesta pasta e remover o script `scripts/game.py` (que pertence apenas ao jogo de exemplo).
 
 **Observação:** Recomendamos que não altere o conteúdo da pasta `scripts/bgf` e nem remova a 
 linha 1 do script `scripts/__init__.py` (onde há a importação do `scripts/bgf`), pois através destes intermediários que 
 o framework carregará os dados e funcionará corretamente.
+
+## `scripts/bgf`
+O módulo `scripts/bgf` contém toda a lógica do framework. **Recomendamos que não altere o seu conteúdo.**
+
+## `scripts/__init__.py`
+O script `scripts/__init__.py` roda a inicialização do framework. O usuário está livre para editar este arquivo à vontade 
+**contanto que não remova a linha 1** (onde há a importação do módulo `scripts/bgf`.
+
+## `scripts/operators.py`
+O script `scripts/operators.py` permite que funções sejam facilmente executadas através de mensagens. O usuário está 
+livre para editar este arquivo à vontade **contanto que não remova a declaração do dicionário `OPERATORS`**. 
+O dicionário `OPERATORS` deve conter o padrão `"NomeDoOperator" : funcaoEmPython`, e a partir disso será possível 
+executar as funções através de uma mensagem como `RunOperator:NomeDoOperador`.
 
 # `sounds`
 A pasta `sounds` contém os sons utilizados no jogo. Ao iniciar o jogo, a lista de todos os sons dentro 
