@@ -1,6 +1,24 @@
 ## Referência
 
-#### UpdateGui
+### UpdateGui
 Solicita atualização dos widgets da interface de usuário, disparando as respectivas transições e atualizando seus textos.
 
-TODO
+**Argumentos:**
+- Nenhum: Atualiza todos os widgets
+- `NomeDoGrupo`: Atualiza apenas os widgets que tenham a propriedade `Group` com os valores definidos neste argumento. 
+Múltiplos grupos de widgets podem ser passados ao separá-los por vírgula.
+
+**Exemplos:**
+- `bge.logic.sendMessage("UpdateGui")` atualizará todos os widgets.
+- `bge.logic.sendMessage("UpdateGui", "MenuDePausa")` atualizará todos os widgets com a propriedade `Group` com o valor `MenuDePausa`.
+- `bge.logic.sendMessage("UpdateGui", "MenuDePausa,Hud")` atualizará todos os widgets com a propriedade `Group` com o valor `MenuDePausa` ou `Hud`.
+
+### SetContext
+Altera o contexto do jogo, substituindo o grupo de cenas atual pelo grupo de cenas definido no contexto especificado, e a música (caso especificada 
+nas definições do contexto).
+
+**Argumentos:**
+- `NomeDoContexto`: Contexto alvo
+
+**Exemplo:**
+- `bge.logic.sendMessage("SetContext", "MainMenu")` mudará do contexto atual para o contexto `MainMenu` especificado em `database/Contexts.json`.
