@@ -1,12 +1,12 @@
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-label-00.png)
 
-Labels são rótulos de texto dinâmicos que permitem a exibição de textos a partir de diversas fontes, sejam elas:
+**GuiLabels** são rótulos de texto dinâmicos que permitem a exibição de textos a partir de diversas fontes, sejam elas:
 
 - Textos estáticos
 - Textos dinâmicos
 - Traduções
 
-A principal propriedade para uma label é a propriedade `Label`, que terá um texto estático ou uma referência para um texto dinâmico.
+A principal propriedade para uma GuiLabel é a propriedade `Label`, que terá um texto estático ou uma referência para um texto dinâmico.
 
 ## Textos Estáticos
 
@@ -38,7 +38,7 @@ na pasta `lang`. Por exemplo:
 - Em `lang/Portugues.json`
     - `"Yes" : "Sim"`
 
-Neste caso, a label mostrará `"Yes"` caso a linguagem definida em `Config.json` for `"English"`, e mostrará `"Sim"` caso a linguagem definida em `Config.json` for `"Portugues"`.
+Neste caso, a GuiLabel mostrará `"Yes"` caso a linguagem definida em `Config.json` for `"English"`, e mostrará `"Sim"` caso a linguagem definida em `Config.json` for `"Portugues"`.
 
 **Observação:** A sintaxe de tradução nada mais é do que um atalho para a expressão de texto dinâmico:
 - `lang[config["Lang"]]["PalavraChave"]`.
