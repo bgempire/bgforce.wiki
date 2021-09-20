@@ -5,7 +5,6 @@
 - [Estrutura do Framework](https://github.com/bgempire/bgforce/wiki/Estrutura-do-Framework)
 - [Widgets](https://github.com/bgempire/bgforce/wiki/Widgets)
     - [Widgets Clicáveis](https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis)
-        - [Comandos](https://github.com/bgempire/bgforce/wiki/Comandos)
     - Tipos
         - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel)
         - [GuiButton](https://github.com/bgempire/bgforce/wiki/GuiButton)
