@@ -4,7 +4,7 @@
 e um elemento de [GuiLabel][2], sendo ambos personalizáveis em suas respectivas propriedades.
 
 Eles são o elemento clicável mais básico, portanto não tem propriedades únicas. Consulte a página de [widgets clicáveis][1] 
-para mais informações.
+e [GuiLabel][2] para informações a respeito de suas propriedades.
 
 [1]: https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis
 [2]: https://github.com/bgempire/bgforce/wiki/GuiLabel
