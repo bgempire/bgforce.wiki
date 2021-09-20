@@ -58,23 +58,19 @@ A pasta `textures/gui` contém as texturas de todos os widgets. Substituir as te
 irá resultar na alteração do tema visual dos widgets. A resolução e proporção das texturas podem ser alteradas, 
 mas é necessário manter a mesma quantidade de tiles e suas distâncias em cada textura.
 
-## Propriedades Comuns
+## Propriedades
 Todos os widgets possuem as seguintes propriedades em comum, todas disponíveis para edição em suas 
 respectivas instâncias, `database/Gui.json` ou `database/Styles.json`.
 
 ### Transition
-Permite adicionar uma animação ao solicitar a atualização dos widgets através da mensagem `UpdateGui`. 
+- Permite adicionar uma animação ao solicitar a atualização dos widgets através do operador `UpdateGui`. 
 As animações disponíveis são: `SlideL`, `SlideR`, `ScaleV`, `ScaleH` e `Arc`.
-
-**Tipo:** str
+- **Tipo:** str
 
 ### TransitionSpeed
-Multiplicador de velocidade de animação de transição do widget.
-
-**Tipo:** float
+- Multiplicador de velocidade de animação de transição do widget.
+- **Tipo:** float
 
 ### UpdateFrequency
-Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada 
-atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo).
-
-**Tipo:** int
+- Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo).
+- **Tipo:** int
