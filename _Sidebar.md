@@ -5,6 +5,8 @@
 - [Estrutura do Framework](https://github.com/bgempire/bgforce/wiki/Estrutura-do-Framework)
 - [Componentes](https://github.com/bgempire/bgforce/wiki/Componentes)
 - [Operadores](https://github.com/bgempire/bgforce/wiki/Operadores)
+    - [Operadores Padrão](https://github.com/bgempire/bgforce/wiki/Operadores-Padrão)
+    - [Operadores Customizados](https://github.com/bgempire/bgforce/wiki/Operadores-Customizados)
 - [Widgets](https://github.com/bgempire/bgforce/wiki/Widgets)
     - [Widgets Clicáveis](https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis)
     - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel)
