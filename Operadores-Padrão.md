@@ -4,7 +4,7 @@
 Solicita atualização dos widgets da interface de usuário, disparando as respectivas transições e atualizando seus textos.
 
 **Argumentos:**
-- Nenhum: Atualiza todos os widgets
+- Nenhum argumento: Atualiza todos os widgets
 - `NomeDoGrupo`: Atualiza apenas os widgets que tenham a propriedade `Group` com os valores definidos neste argumento. 
 Múltiplos grupos de widgets podem ser passados ao separá-los por vírgula.
 
