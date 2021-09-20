@@ -42,3 +42,46 @@ Neste caso, a GuiLabel mostrará `"Yes"` caso a linguagem definida em `Config.js
 
 **Observação:** A sintaxe de tradução nada mais é do que um atalho para a expressão de texto dinâmico:
 - `lang[config["Lang"]]["PalavraChave"]`.
+
+## Propriedades
+Abaixo estão listadas as propriedades comuns entre os widgets com labels.
+
+### LineSize
+- Especifica o número de caracteres que cada linha de texto terá antes de sua quebra. Também afeta o comportamento da propriedade `Justify`.
+- **Tipo:** int
+
+### Justify
+- Alinhamento do texto. Pode ser `Left`, `Center` ou `Right`.
+- **Tipo:** str
+
+### LabelColor
+- Cor `[r, g, b, a]` do texto. Por exemplo, vermelho é: `[1.0, 0.0, 0.0, 1.0]`.
+- **Tipo:** [float, float, float, float]
+
+### LabelColorDisabled
+- Cor `[r, g, b, a]` do texto quando a propriedade `Enabled` do widget é falsa. Por exemplo, verde é: `[0.0, 1.0, 0.0, 1.0]`.
+- **Tipo:** [float, float, float, float]
+
+### LabelOffset
+- Deslocamento `[x, y]` do texto em relação ao centro da instância. Exemplo: `[0.5, -0.5]`.
+- **Tipo:** [float, float]
+
+### LabelSize
+- Fator de escala do texto, também afeta o tamanho da sombra. Exemplo: `0.65`.
+- **Tipo:** float
+
+### ShadowColor
+- Cor `[r, g, b, a]` da sombra do texto. Por exemplo, azul é: `[0.0, 0.0, 1.0, 1.0]`.
+- **Tipo:** [float, float, float, float]
+
+### ShadowColorDisabled
+- Cor `[r, g, b, a]` da sombra do texto quando a propriedade `Enabled` do widget é falsa. Por exemplo, branco meio transparente é: `[1.0, 1.0, 1.0, 0.5]`.
+- **Tipo:** [float, float, float, float]
+
+### ShadowOffset
+- Deslocamento `[x, y]` da sombra do texto em relação ao centro da instância. Exemplo: `[0.5, -0.5]`.
+- **Tipo:** [float, float]
+
+### ShadowEnable
+- Especifica a sombra será visível.
+- **Tipo:** bool
