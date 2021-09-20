@@ -74,5 +74,5 @@ Abaixo estão listadas as propriedade comuns entre os widgets clicáveis.
 - **Tipo:** [float, float, float, float]
 
 ### ColorDisabled
-- Cor `[r, g, b, a]` do elemento clicável quando a propriedade `Enabled` fo widget é falsa. Por exemplo, branco meio transparente é: `[1.0, 1.0, 1.0, 0.5]`.
+- Cor `[r, g, b, a]` do elemento clicável quando a propriedade `Enabled` do widget é falsa. Por exemplo, branco meio transparente é: `[1.0, 1.0, 1.0, 0.5]`.
 - **Tipo:** [float, float, float, float]
