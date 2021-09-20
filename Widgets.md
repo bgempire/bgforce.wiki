@@ -20,8 +20,8 @@ Para utilizar um widget do BGForce:
 Com isso será instanciado no blend atual o widget selecionado. Nesta instância é possível adicionar propriedades para 
 personalizar o widget de acordo com a necessidade.
 
-## Database
-Abaixo estão definidos os arquivos da database que permitem a personalização do sistema de GUI do BGForce.
+## Personalização
+Abaixo estão definidos os arquivos que permitem a personalização do sistema de GUI do BGForce.
 
 ### database/Gui.json
 O arquivo `database/Gui.json` contém as definições de todos os widgets disponíveis, e pode ser personalizado para 
@@ -49,9 +49,18 @@ do padrão, mas semelhantes entre si. Neste caso:
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-gui-01.jpg)
 
+### fonts
+A pasta `fonts` contém as fontes `.ttf` utilizadas por cada widget específico. Substituir as fontes padrão por 
+novas fontes irá resultar na alteração das fontes dos widgets.
+
+### textures/gui
+A pasta `textures/gui` contém as texturas de todos os widgets. Substituir as texturas padrão por novas texturas 
+irá resultar na alteração do tema visual dos widgets. A resolução e proporção das texturas podem ser alteradas, 
+mas é necessário manter a mesma quantidade de tiles e suas distâncias em cada textura.
+
 ## Propriedades Comuns
-Todos os widgets tem as seguintes propriedades personalizáveis disponíveis para edição em suas instâncias, 
-`database/Gui.json` ou `database/Styles.json`.
+Todos os widgets possuem as seguintes propriedades em comum, todas disponíveis para edição em suas 
+respectivas instâncias, `database/Gui.json` ou `database/Styles.json`.
 
 ### Transition
 Permite adicionar uma animação ao solicitar a atualização dos widgets através da mensagem `UpdateGui`. 
