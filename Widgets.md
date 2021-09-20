@@ -23,11 +23,11 @@ personalizar o widget de acordo com a necessidade.
 ## Database
 Abaixo estão definidos os arquivos da database que permitem a personalização do sistema de GUI do BGForce.
 
-### `database/Gui.json`
+### database/Gui.json
 O arquivo `database/Gui.json` contém as definições de todos os widgets disponíveis, e pode ser personalizado para 
 definir os valores padrão dos widgets.
 
-### `database/Styles.json`
+### database/Styles.json
 O arquivo `database/Styles.json` contém definições de estilos personalizados. O conceito de estilos no BGForce é 
 semelhante ao conceito de classes em CSS, portanto vários widgets podem compartilhar um único estilo.
 
