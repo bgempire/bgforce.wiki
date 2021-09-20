@@ -1,5 +1,3 @@
-[](![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-button-00.png))
-
 **GuiIconButtons** são widgets clicáveis capazes de executar comandos. São semelhantes aos [**GuiButtons**][3], 
 com o adicional de terem uma propriedade que permite a alteração de seu ícone 
 (definido na textura `textures/gui/IconButtonIcons.png`). Eles são compostos por um [widget clicável][1] e um 
