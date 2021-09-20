@@ -14,7 +14,8 @@ utilizar os recursos de:
 - Reprodução de música e efeitos sonoros
 
 A cena `ScnManager` **deve ser a cena ativa no arquivo blend principal do jogo**, e a partir dela as definições 
-de contextos do jogo serão obedecidas, adicionando e removendo outras cenas automaticamente.
+de contextos do jogo serão obedecidas, adicionando e removendo outras cenas automaticamente e podendo executar 
+as mais diversas ações por meio dos operadores.
 
 ## Cursor do Mouse: `LibBgf.blend` > `ScnMouseCursor`
 
