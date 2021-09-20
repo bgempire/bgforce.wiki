@@ -22,3 +22,9 @@ nas definições do contexto).
 
 **Exemplo:**
 - `bge.logic.sendMessage("SetContext", "MainMenu")` mudará do contexto atual para o contexto `MainMenu` especificado em `database/Contexts.json`.
+
+### SaveConfig
+Salva as configurações de usuário atuais no arquivo `Config.json`.
+
+**Exemplo:**
+- `bge.logic.sendMessage("SaveConfig")`
