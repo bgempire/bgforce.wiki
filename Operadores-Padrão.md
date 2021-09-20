@@ -4,6 +4,22 @@ ativo no jogo para serem executados.
 
 ## Referência
 
+### SaveConfig
+Salva as configurações de usuário atuais no arquivo `Config.json`.
+
+**Exemplo:**
+- `bge.logic.sendMessage("SaveConfig")`
+
+### SetContext
+Altera o contexto do jogo, substituindo o grupo de cenas atual pelo grupo de cenas definido no contexto especificado, e a música (caso especificada 
+nas definições do contexto).
+
+**Argumentos:**
+- `NomeDoContexto`: Contexto alvo
+
+**Exemplo:**
+- `bge.logic.sendMessage("SetContext", "MainMenu")` mudará do contexto atual para o contexto `MainMenu` especificado em `database/Contexts.json`.
+
 ### UpdateGui
 Solicita atualização dos widgets da interface de usuário, disparando as respectivas transições e atualizando seus textos.
 
@@ -16,19 +32,3 @@ Múltiplos grupos de widgets podem ser passados ao separá-los por vírgula.
 - `bge.logic.sendMessage("UpdateGui")` atualizará todos os widgets.
 - `bge.logic.sendMessage("UpdateGui", "MenuDePausa")` atualizará todos os widgets com a propriedade `Group` com o valor `MenuDePausa`.
 - `bge.logic.sendMessage("UpdateGui", "MenuDePausa,Hud,Outros")` atualizará todos os widgets com a propriedade `Group` com os valores `MenuDePausa`, `Hud` ou `Outros`.
-
-### SetContext
-Altera o contexto do jogo, substituindo o grupo de cenas atual pelo grupo de cenas definido no contexto especificado, e a música (caso especificada 
-nas definições do contexto).
-
-**Argumentos:**
-- `NomeDoContexto`: Contexto alvo
-
-**Exemplo:**
-- `bge.logic.sendMessage("SetContext", "MainMenu")` mudará do contexto atual para o contexto `MainMenu` especificado em `database/Contexts.json`.
-
-### SaveConfig
-Salva as configurações de usuário atuais no arquivo `Config.json`.
-
-**Exemplo:**
-- `bge.logic.sendMessage("SaveConfig")`
