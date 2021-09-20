@@ -48,3 +48,24 @@ do padrão, mas semelhantes entre si. Neste caso:
 - Adicione em todos os widgets de texto que deverão ter esse estilo uma propriedade com a classe criada:
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-gui-01.jpg)
+
+## Propriedades Comuns
+Todos os widgets tem as seguintes propriedades personalizáveis disponíveis para edição em suas instâncias, 
+`database/Gui.json` ou `database/Styles.json`.
+
+### Transition
+Permite adicionar uma animação ao solicitar a atualização dos widgets através da mensagem `UpdateGui`. 
+As animações disponíveis são: `SlideL`, `SlideR`, `ScaleV`, `ScaleH` e `Arc`.
+
+**Tipo:** str
+
+### TransitionSpeed
+Multiplicador de velocidade de animação de transição do widget.
+
+**Tipo:** float
+
+### UpdateFrequency
+Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada 
+atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo).
+
+**Tipo:** int
