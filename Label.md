@@ -27,7 +27,7 @@ Os textos dinâmicos utilizam um caractere `>` antes da expressão.
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-label-03.png)
 
-Traduções são um tipo especial de texto que variam de acordo com a linguagem definida no `Config.json` na raiz do projeto.
+Traduções são um tipo especial de texto dinâmico que variam de acordo com a linguagem definida no `Config.json` na raiz do projeto.
 
 As traduções utilizam um caractere `#` seguido de uma palavra chave que deve estar disponível nos arquivos de linguagem 
 na pasta `lang`. Por exemplo:
@@ -39,3 +39,5 @@ na pasta `lang`. Por exemplo:
     - `"Yes" : "Sim"`
 
 Neste caso, a label mostrará `"Yes"` caso a linguagem definida em `Config.json` for `"English"`, e mostrará `"Sim"` caso a linguagem definida em `Config.json` for `"Portugues"`.
+
+**Observação:** A sintaxe de tradução nada mais é do que um atalho para a expressão de texto dinâmico: `lang[config["Lang"]]["PalavraChave"]`.
