@@ -9,7 +9,7 @@ dados, assim facilitando o trabalho em equipe quando usado com um sistema de ver
 conflitos de arquivos blend). Além disso, o framework tenta facilitar ao máximo a execução das rotinas mais comuns, de forma que elas 
 sejam amigáveis de serem realizadas até mesmo para quem não tem um conhecimento mais avançado a respeito de programação.
 
-# Principais Funcionalidades
+## Principais Funcionalidades
 Dentre as diversas funcionalidades do BGForce, destacamos:
 
 - Arquitetura focada na granularidade, facilitando o trabalho em equipe ao usar sistemas de versionamento (como o Git)
