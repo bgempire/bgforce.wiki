@@ -13,18 +13,31 @@ Levando em conta um script qualquer que esteja dentro da pasta `scripts`, para i
 ```python
 from .bgf import database
 
-# Get a property read from database/Global.json
+# Obter propriedade lida de database/Global.json
 contextFadeSpeed = database["Global"]["ContextFadeSpeed"]
 ```
 
 # `fonts`
 A pasta `fonts` contém as fontes utilizadas pelos widgets de interface de usuário do framework. Basta substituir 
-os arquivos de fontes existentes para alterar as fontes padrão das interfaces de usuário.
+os arquivos de fontes existentes para alterar as fontes padrão da interface de usuário.
 
 # `lang`
 A pasta `lang` contém os arquivos de tradução usados pelos widgets com suporte a texto. O modelo dos arquivos de 
 tradução segue o padrão: `"PalavraChave" : "Tradução"`, onde a palavra chave deve existir e ser igual em todos 
-os arquivos da pasta `lang` e a tradução deve conter o texto traduzido de fato.
+os arquivos da pasta `lang`, e a tradução deve conter o texto traduzido de fato.
+
+Os dados podem ser acessados como dicionários ao importar a variável `lang` do módulo `scripts/bgf` (porém raramente 
+isso será necessário, uma vez que os widgets de interface de usuário automatizam o processo de tradução).
+
+#### Exemplo
+Levando em conta um script qualquer que esteja dentro da pasta `scripts`, para importar `lang` use o código:
+
+```python
+from .bgf import lang
+
+# Obter a propriedade lida de lang/English.json
+langPrevious = lang["English"]["Previous"]
+```
 
 # `scripts`
 A pasta `scripts` contém os scripts da lógica de programação do jogo. Em geral, o usuário está livre para adicionar seus 
@@ -44,7 +57,7 @@ O script `scripts/__init__.py` roda a inicialização do framework. O usuário e
 ## `scripts/operators.py`
 O script `scripts/operators.py` permite que funções sejam facilmente executadas através de mensagens. O usuário está 
 livre para editar este arquivo à vontade **contanto que não remova a declaração do dicionário `OPERATORS`**. 
-O dicionário `OPERATORS` deve conter o padrão `"NomeDoOperator" : funcaoEmPython`, e a partir disso será possível 
+O dicionário `OPERATORS` deve conter o padrão `"NomeDoOperador" : funcaoEmPython`, e a partir disso será possível 
 executar as funções através de uma mensagem como `RunOperator:NomeDoOperador`.
 
 # `sounds`
@@ -101,6 +114,6 @@ Levando em conta um script qualquer que esteja dentro da pasta `scripts`, para i
 ```python
 from .bgf import config
 
-# Get a property read from Config.json
+# Obter propriedade lida de Config.json
 volSfx = config["VolSfx"]
 ```
