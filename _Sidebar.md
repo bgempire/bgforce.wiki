@@ -2,7 +2,7 @@
 
 - [Introdução](https://github.com/bgempire/bgforce/wiki/Home)
 - [Motivações](https://github.com/bgempire/bgforce/wiki/Motivações)
-- [Estrutura do Framework](https://github.com/bgempire/bgforce/wiki/Estrutura-do-Framework)
+- [Estrutura](https://github.com/bgempire/bgforce/wiki/Estrutura)
 - [Componentes](https://github.com/bgempire/bgforce/wiki/Componentes)
 - [Contextos](https://github.com/bgempire/bgforce/wiki/Contextos)
 - [Operadores](https://github.com/bgempire/bgforce/wiki/Operadores)
