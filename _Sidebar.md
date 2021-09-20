@@ -1,7 +1,7 @@
 # Índice
 
 - [Introdução](https://github.com/bgempire/bgforce/wiki/Home)
-- [Arquitetura Granular](https://github.com/bgempire/bgforce/wiki/Arquitetura-Granular)
+- [Motivações](https://github.com/bgempire/bgforce/wiki/Motivações)
 - [Estrutura do Framework](https://github.com/bgempire/bgforce/wiki/Estrutura-do-Framework)
 - [Componentes](https://github.com/bgempire/bgforce/wiki/Componentes)
 - [Contextos](https://github.com/bgempire/bgforce/wiki/Contextos)
