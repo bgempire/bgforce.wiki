@@ -2,7 +2,20 @@ A estrutura de arquivos do BGForce possui um padrão conciso e otimizado para o 
 A seguir será explicado o objetivo de cada pasta e arquivo relevante do framework.
 
 # `database`
-TODO
+A pasta `database` contém definições de estruturas de dados utilizadas pelo framework. O usuário está livre para 
+adicionar novos arquivos à esta pasta **contanto que não remova nenhum dos arquivos padrão**.
+
+Os dados podem ser acessados como dicionários ao importar a variável `database` do módulo `scripts/bgf`.
+
+#### Exemplo
+Levando em conta um script qualquer que esteja dentro da pasta `scripts`, para importar `database` use o código:
+
+```python
+from .bgf import database
+
+# Get a property read from database/Global.json
+contextFadeSpeed = database["Global"]["ContextFadeSpeed"]
+```
 
 # `fonts`
 A pasta `fonts` contém as fontes utilizadas pelos widgets de interface de usuário do framework. Basta substituir 
@@ -14,7 +27,7 @@ tradução segue o padrão: `"PalavraChave" : "Tradução"`, onde a palavra chav
 os arquivos da pasta `lang` e a tradução deve conter o texto traduzido de fato.
 
 # `scripts`
-A pasta `scripts` contém os scripts da lógica de programação do jogo. Em geral o usuário está livre para adicionar seus 
+A pasta `scripts` contém os scripts da lógica de programação do jogo. Em geral, o usuário está livre para adicionar seus 
 próprios scripts nesta pasta e remover o script `scripts/game.py` (que pertence apenas ao jogo de exemplo).
 
 **Observação:** Recomendamos que não altere o conteúdo da pasta `scripts/bgf` e nem remova a 
@@ -26,7 +39,7 @@ O módulo `scripts/bgf` contém toda a lógica do framework. **Recomendamos que 
 
 ## `scripts/__init__.py`
 O script `scripts/__init__.py` roda a inicialização do framework. O usuário está livre para editar este arquivo à vontade 
-**contanto que não remova a linha 1** (onde há a importação do módulo `scripts/bgf`.
+**contanto que não remova a linha 1** (onde há a importação do módulo `scripts/bgf`).
 
 ## `scripts/operators.py`
 O script `scripts/operators.py` permite que funções sejam facilmente executadas através de mensagens. O usuário está 
@@ -51,10 +64,43 @@ os sons de exemplo existentes nesta pasta e adicionar seus próprios sons, que p
 facilmente reproduzidos através de uma mensagem `PlaySfx:NomeDoSom`.
 
 # `textures`
-TODO
+A pasta `textures` contém as texturas do jogo. Em geral, o usuário está livre para adicionar suas próprias texturas 
+nesta pasta conforme a necessidade.
+
+## `textures/gui`
+A pasta `textures/gui` contém as texturas dos widgets de interface de usuário. O usuário está livre para personalizar 
+as texturas existentes para criar seu próprio tema de interface de usuário.
 
 # `LibBgf.blend`
-TODO
+O arquivo `LibBgf.blend` contém todos os grupos e cenas necessários para o funcionamento do framework. Nele se encontram:
+
+- Grupos de widgets de interface de usuário
+    - Button
+    - Checkbox
+    - IconButton
+    - Image
+    - Input
+    - Label
+    - List
+    - MeshButton
+- Cenas de funcionalidades gerais
+    - ScnManager (gerenciador do BGForce)
+    - ScnMouseCursor (cursor do mouse personalizável)
+
+Basta linkar (`File` > `Link`) os dados a partir de outro arquivo blend para utilizar suas funcionalidades.
 
 # `Config.json`
-TODO
+O arquivo `Config.json` contém as configurações de usuário do jogo. O usuário está livre para adicionar novas 
+configurações a este arquivo **contanto que não remova as configurações existentes**.
+
+Os dados podem ser acessados como um dicionário ao importar a variável `config` do módulo `scripts/bgf`.
+
+#### Exemplo
+Levando em conta um script qualquer que esteja dentro da pasta `scripts`, para importar `config` use o código:
+
+```python
+from .bgf import config
+
+# Get a property read from Config.json
+volSfx = config["VolSfx"]
+```
