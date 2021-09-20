@@ -74,3 +74,15 @@ As animações disponíveis são: `SlideL`, `SlideR`, `ScaleV`, `ScaleH` e `Arc`
 ### UpdateFrequency
 - Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo).
 - **Tipo:** int
+
+### Update
+- Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo). 
+    - É diferente da propriedade `UpdateFrequency`, pois tem prioridade sobre esta e atualiza os textos do widget independentemente da transição. **Útil em labels que precisam ser atualizadas em tempo real**.
+    - Não tem efeito se adicionado em `database/Gui.json` ou `database/Styles.json`, apenas funciona caso adicionado como propriedade na instância do widget.
+- **Tipo:** int
+
+### Enabled
+- Se o widget está ativado. Isso afeta diversas funcionalidades, desde sua aparência até a possibilidade de ser clicado (caso seja um widget clicável).
+    - Pode ser um booleano literal ou uma string com uma expressão em Python. Por exemplo: `config["Fullscreen"] == True`.
+    - Não tem efeito se adicionado em `database/Gui.json` ou `database/Styles.json`, apenas funciona caso adicionado como propriedade na instância do widget.
+- **Tipo:** bool ou str
