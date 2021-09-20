@@ -3,7 +3,7 @@ A seguir será explicado o objetivo de cada pasta e arquivo relevante do framewo
 
 ## database
 A pasta `database` contém definições de estruturas de dados utilizadas pelo framework. O usuário está livre para 
-adicionar novos arquivos à esta pasta **contanto que não remova nenhum dos arquivos padrão**.
+adicionar novos arquivos à esta pasta e editar os arquivos existentes **contanto que não remova nenhum dos arquivos padrão**.
 
 Os dados podem ser acessados como dicionários ao importar a variável `database` do módulo `scripts/bgf`.
 
