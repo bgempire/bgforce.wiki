@@ -4,8 +4,8 @@ com o adicional de terem uma propriedade que permite a alteração de seu ícone
 elemento de [GuiLabel][2], sendo ambos personalizáveis em suas respectivas propriedades.
 
 ## Propriedades
-Abaixo está listada a propriedade única deste widget. Consulte a página de [widgets clicáveis][1] e [GuiLabel][2] 
-para informações a respeito de suas outras propriedades.
+Abaixo está listada a propriedade única deste widget. Consulte a página de [Widgets Clicáveis][1] e [GuiLabel][2] 
+para referência de suas outras propriedades.
 
 ### Icon
 Número de índice que representa um ícone presente na textura `textures/gui/IconButtonIcons.png`.
