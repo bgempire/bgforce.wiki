@@ -40,4 +40,5 @@ na pasta `lang`. Por exemplo:
 
 Neste caso, a label mostrará `"Yes"` caso a linguagem definida em `Config.json` for `"English"`, e mostrará `"Sim"` caso a linguagem definida em `Config.json` for `"Portugues"`.
 
-**Observação:** A sintaxe de tradução nada mais é do que um atalho para a expressão de texto dinâmico: `lang[config["Lang"]]["PalavraChave"]`.
+**Observação:** A sintaxe de tradução nada mais é do que um atalho para a expressão de texto dinâmico:
+- `lang[config["Lang"]]["PalavraChave"]`.
