@@ -2,7 +2,7 @@ BGForce contém alguns componentes que podem ser adicionados ao jogo. Estes comp
 de cenas dentro do arquivo `LibBgf.blend`, e podem ser linkadas (`File` > `Link`) no arquivo blend 
 principal do jogo para uso.
 
-## Gerenciador: `LibBgf.blend/ScnManager`
+## Gerenciador: `LibBgf.blend` > `ScnManager`
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-components-00.png)
 
@@ -16,7 +16,7 @@ utilizar os recursos de:
 A cena `ScnManager` **deve ser a cena ativa no arquivo blend principal do jogo**, e a partir dela as definições 
 de contextos do jogo serão obedecidas, adicionando e removendo outras cenas automaticamente.
 
-## Cursor do Mouse: `LibBgf.blend/ScnMouseCursor`
+## Cursor do Mouse: `LibBgf.blend` > `ScnMouseCursor`
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-components-01.png)
 
