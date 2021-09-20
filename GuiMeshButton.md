@@ -1,1 +1,16 @@
-Em progresso...
+**GuiMeshButtons** são widgets clicáveis capazes de executar comandos. São semelhantes aos [**GuiButtons**][2], 
+com o adicional de terem uma propriedade que permite a alteração de sua malha, que pode ser qualquer uma presente 
+na mesma cena do widget em questão. Eles são compostos por um [widget clicável][1], sendo personalizáveis em suas propriedades.
+
+## Propriedades
+Abaixo está listada a propriedade única deste widget. Consulte a página de [widgets clicáveis][1] para informações 
+a respeito de suas outras propriedades.
+
+### Mesh
+Nome da malha que será definida para este widget. A malha deve estar presente na mesma cena que este widget, podendo 
+estar em um objeto numa camada oculta ou não.
+
+**Tipo:** str
+
+[1]: https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis
+[2]: https://github.com/bgempire/bgforce/wiki/GuiButton
