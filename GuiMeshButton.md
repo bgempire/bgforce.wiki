@@ -3,8 +3,7 @@ com o adicional de terem uma propriedade que permite a alteração de sua malha,
 na mesma cena do widget em questão. Eles são compostos por um [widget clicável][1], sendo personalizáveis em suas propriedades.
 
 ## Propriedades
-Abaixo está listada a propriedade única deste widget. Consulte a página de [widgets clicáveis][1] para informações 
-a respeito de suas outras propriedades.
+Abaixo está listada a propriedade única deste widget. Consulte a página de [Widgets Clicáveis][1] para referência de suas outras propriedades.
 
 ### Mesh
 Nome da malha que será definida para este widget. A malha deve estar presente na mesma cena que este widget, podendo 
