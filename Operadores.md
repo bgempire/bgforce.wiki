@@ -1,4 +1,4 @@
-Operadores são mensagens específicas que podem ser enviadas e recebidas por widgets ou o gerenciador do 
+Operadores são mensagens específicas que podem ser enviadas e recebidas por widgets ou pelo gerenciador do 
 BGForce, e a partir disso podem executar uma função pré-determinada. O BGForce provê alguns operadores 
 padrão e dá ao usuário a possibilidade de criar operadores customizados.
 
