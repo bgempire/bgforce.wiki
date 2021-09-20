@@ -1,13 +1,13 @@
-Widgets clicáveis (como `GuiButton`, `GuiList`, etc) podem conter propriedades iniciando com o nome `Command`
-(por exemplo: `Command`, `Command1`, `Command2`, etc). Essas propriedades contém comandos que serão executados 
-ao clicar no widget em questão. As propriedades serão colocadas em ordem alfabética e serão executadas uma após 
-a outra (a menos que um modificador `!` seja usado).
+[Widgets clicáveis](https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis) podem conter propriedades 
+iniciando com o nome `Command` (por exemplo: `Command`, `Command1`, `Command2`, etc). Essas propriedades contém 
+comandos que serão executados ao clicar no widget em questão. As propriedades serão colocadas em ordem alfabética 
+e serão executadas uma após a outra (a menos que um modificador `!` seja usado).
 
 ### Modificador Instantâneo: `!`
 
 O comando será executado no período intermediário entre o fim da transição de saída e o início da transição de 
 entrada do widget, portanto ele não é executado imediatamente. Para executar o comando imediatamente ao clicar 
-no widget utilize o prefixo `!` no valor do comando. Por exemplo:
+no widget, utilize o prefixo `!` no valor do comando. Por exemplo:
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-referencia-instant.png)
 
@@ -29,6 +29,7 @@ código Python é válido nesta expressão.
 
 #### Comando de Posição de Câmera: `[x, y]`
 Uma rotina comum em interfaces de usuário é mudar a posição da câmera para mostrar layouts de widgets diferentes. 
-Um comando com um valor iniciado com `[` ou `(` será interpretado como uma coordenada.
+Um comando com um valor iniciado com `[` ou `(` será interpretado como uma coordenada, e transportará a câmera da 
+cena do widget em questão para a posição `[x, y]` definida.
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-referencia-command-camera.png)
