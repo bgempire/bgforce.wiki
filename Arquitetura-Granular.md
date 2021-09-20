@@ -3,10 +3,12 @@ seus dados embutidos em um único arquivo blend, incluindo cenas, grupos, textur
 aceitável para projetos pequenos e feitos por uma única pessoa, mas torna extremamente difícil trabalhar em equipe ou em 
 projetos mais complexos e/ou escaláveis devido a necessidade de trocar arquivos entre as pessoas envolvidas, inclusive 
 necessitando fazer uma mistura manual de alterações através de `File` > `Append` no caso das duas pessoas fazerem alterações 
-ao mesmo tempo e precisarem unir essas alterações em um blend só. Esse problema se torna ainda maior caso a equipe pretenda 
-utilizar um sistema de versionamento como o Git, pois como os arquivos blends são binários não há como versionar apenas a 
-parte que foi alterada (como é o caso de linhas de código em texto), e nesse caso o arquivo blend inteiro será versionado, 
-criando assim um histórico que não permitirá o uso do potencial real do sistema de versionamento.
+ao mesmo tempo e precisarem unir essas alterações em um blend só.
+
+Esse problema se agrava ainda mais caso a equipe pretenda utilizar um sistema de versionamento como o Git, pois como os 
+arquivos blends são binários não há como versionar apenas a parte que foi alterada (como é o caso de linhas de código em 
+texto), e nesse caso o arquivo blend inteiro será versionado, criando assim um histórico que não permitirá o uso do 
+potencial real do sistema de versionamento.
 
 O contraponto da abordagem de monólito no desenvolvimento em BGE e UPBGE é a arquitetura granular. Neste caso, ao invés de 
 termos todos os dados embutidos em um único arquivo blend, teremos todos os dados que pudermos (e for conveniente) separar 
@@ -15,7 +17,7 @@ facilita o uso de editores externos para estes arquivos), e arquivos blends ser�
 jogo (como `LibJogador.blend`, `LibCenario.blend`) funcionando como uma espécie de 'árvore' de bibliotecas, e se 
 interligarão através de linkagem (`File` > `Link`) em arquivos blend e cenas que de fato serão mostradas no jogo (como 
 `ScnFase1.blend`, `Jogo.blend`), seja através de instâncias de grupos como instâncias de cenas. 
-O [bge.logic.LibLoad](https://docs.blender.org/api/2.79/bge.logic.html#bge.logic.LibLoad) também é uma abordagem aceitável para esse 
+O [`bge.logic.LibLoad`](https://docs.blender.org/api/2.79/bge.logic.html#bge.logic.LibLoad) também é uma abordagem aceitável para esse 
 fim, porém o uso de `File` > `Link` é mais transparente para não-programadores.
 
 O BGForce é desenvolvido e testado na prática pela equipe de desenvolvedores e artistas do BGEmpire, e foi pensado com a 
