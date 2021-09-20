@@ -46,10 +46,6 @@ Neste caso, a GuiLabel mostrará `"Yes"` caso a linguagem definida em `Config.js
 ## Propriedades
 Abaixo estão listadas as propriedades comuns entre os widgets com labels.
 
-### LineSize
-- Especifica o número de caracteres que cada linha de texto terá antes de sua quebra. Também afeta o comportamento da propriedade `Justify`.
-- **Tipo:** int
-
 ### Justify
 - Alinhamento do texto. Pode ser `Left`, `Center` ou `Right`.
 - **Tipo:** str
@@ -70,6 +66,10 @@ Abaixo estão listadas as propriedades comuns entre os widgets com labels.
 - Fator de escala do texto, também afeta o tamanho da sombra. Exemplo: `0.65`.
 - **Tipo:** float
 
+### LineSize
+- Especifica o número de caracteres que cada linha de texto terá antes de sua quebra. Também afeta o comportamento da propriedade `Justify`.
+- **Tipo:** int
+
 ### ShadowColor
 - Cor `[r, g, b, a]` da sombra do texto. Por exemplo, azul é: `[0.0, 0.0, 1.0, 1.0]`.
 - **Tipo:** [float, float, float, float]
@@ -78,10 +78,10 @@ Abaixo estão listadas as propriedades comuns entre os widgets com labels.
 - Cor `[r, g, b, a]` da sombra do texto quando a propriedade `Enabled` do widget é falsa. Por exemplo, branco meio transparente é: `[1.0, 1.0, 1.0, 0.5]`.
 - **Tipo:** [float, float, float, float]
 
-### ShadowOffset
-- Deslocamento `[x, y]` da sombra do texto em relação ao centro da instância. Exemplo: `[0.5, -0.5]`.
-- **Tipo:** [float, float]
-
 ### ShadowEnable
 - Especifica a sombra será visível.
 - **Tipo:** bool
+
+### ShadowOffset
+- Deslocamento `[x, y]` da sombra do texto em relação ao centro da instância. Exemplo: `[0.5, -0.5]`.
+- **Tipo:** [float, float]
