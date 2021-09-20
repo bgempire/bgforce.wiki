@@ -62,25 +62,6 @@ mas é necessário manter a mesma quantidade de tiles e suas distâncias em cada
 Todos os widgets possuem as seguintes propriedades em comum, todas disponíveis para edição em suas 
 respectivas instâncias, `database/Gui.json` ou `database/Styles.json`.
 
-### Transition
-- Permite adicionar uma animação ao solicitar a atualização dos widgets através do operador `UpdateGui`. 
-As animações disponíveis são: `SlideL`, `SlideR`, `ScaleV`, `ScaleH` e `Arc`.
-- **Tipo:** str
-
-### TransitionSpeed
-- Multiplicador de velocidade de animação de transição do widget.
-- **Tipo:** float
-
-### UpdateFrequency
-- Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo).
-- **Tipo:** int
-
-### Update
-- Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo). 
-    - É diferente da propriedade `UpdateFrequency`, pois tem prioridade sobre esta e atualiza os textos do widget independentemente da transição. **Útil em labels que precisam ser atualizadas em tempo real**.
-    - Não tem efeito se adicionado em `database/Gui.json` ou `database/Styles.json`, apenas funciona caso adicionado como propriedade na instância do widget.
-- **Tipo:** int
-
 ### Enabled
 - Se o widget está ativado. Isso afeta diversas funcionalidades, desde sua aparência até a possibilidade de ser clicado (caso seja um widget clicável).
     - Pode ser um booleano literal ou uma string com uma expressão em Python. Por exemplo: `config["Fullscreen"] == True`.
@@ -92,3 +73,22 @@ As animações disponíveis são: `SlideL`, `SlideR`, `ScaleV`, `ScaleH` e `Arc`
     - É usado pelo operador `UpdateGui` para atualizar apenas widgets que pertencem a determinado grupo.
     - Não tem efeito se adicionado em `database/Gui.json` ou `database/Styles.json`, apenas funciona caso adicionado como propriedade na instância do widget.
 - **Tipo:** str
+
+### Transition
+- Permite adicionar uma animação ao solicitar a atualização dos widgets através do operador `UpdateGui`. 
+As animações disponíveis são: `SlideL`, `SlideR`, `ScaleV`, `ScaleH` e `Arc`.
+- **Tipo:** str
+
+### TransitionSpeed
+- Multiplicador de velocidade de animação de transição do widget.
+- **Tipo:** float
+
+### Update
+- Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo). 
+    - É diferente da propriedade `UpdateFrequency`, pois tem prioridade sobre esta e atualiza os textos do widget independentemente da transição. **Útil em labels que precisam ser atualizadas em tempo real**.
+    - Não tem efeito se adicionado em `database/Gui.json` ou `database/Styles.json`, apenas funciona caso adicionado como propriedade na instância do widget.
+- **Tipo:** int
+
+### UpdateFrequency
+- Intervalo de atualização da lógica do widget em quadros. Quanto maior o valor, maior o tempo entre cada atualização. Por exemplo: um valor de `60` fará o widget atualizar sua lógica a cada 60 quadros (1 segundo).
+- **Tipo:** int
