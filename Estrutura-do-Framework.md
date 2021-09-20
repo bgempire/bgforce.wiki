@@ -88,14 +88,14 @@ as texturas existentes para criar seu próprio tema de interface de usuário.
 O arquivo `LibBgf.blend` contém todos os grupos e cenas necessários para o funcionamento do framework. Nele se encontram:
 
 - Grupos de widgets de interface de usuário
-    - Button
-    - Checkbox
-    - IconButton
-    - Image
-    - Input
-    - Label
-    - List
-    - MeshButton
+    - GuiButton
+    - GuiCheckbox
+    - GuiIconButton
+    - GuiImage
+    - GuiInput
+    - GuiLabel
+    - GuiList
+    - GuiMeshButton
 - Cenas de funcionalidades gerais
     - ScnManager (gerenciador do BGForce)
     - ScnMouseCursor (cursor do mouse personalizável)
