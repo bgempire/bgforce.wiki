@@ -11,7 +11,7 @@ Múltiplos grupos de widgets podem ser passados ao separá-los por vírgula.
 **Exemplos:**
 - `bge.logic.sendMessage("UpdateGui")` atualizará todos os widgets.
 - `bge.logic.sendMessage("UpdateGui", "MenuDePausa")` atualizará todos os widgets com a propriedade `Group` com o valor `MenuDePausa`.
-- `bge.logic.sendMessage("UpdateGui", "MenuDePausa,Hud")` atualizará todos os widgets com a propriedade `Group` com o valor `MenuDePausa` ou `Hud`.
+- `bge.logic.sendMessage("UpdateGui", "MenuDePausa,Hud,Outros")` atualizará todos os widgets com a propriedade `Group` com os valores `MenuDePausa`, `Hud` ou `Outros`.
 
 ### SetContext
 Altera o contexto do jogo, substituindo o grupo de cenas atual pelo grupo de cenas definido no contexto especificado, e a música (caso especificada 
