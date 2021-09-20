@@ -4,8 +4,8 @@ O BGForce provê um poderoso sistema de interfaces de usuário altamente customi
 
 ## Conceito
 Os widgets de interface de usuário do BGForce são baseados no uso de bibliotecas do Blender (linked libraries). 
-Uma vez que os grupos dos widgets são instanciados no blend desejado é possível adicionar propriedades 
-para customizar o comportamento dos widgets. Existem vários widgets para diversos fins e com diversas opções disponíveis.
+Uma vez que os grupos dos widgets são instanciados no arquivo blend desejado é possível adicionar propriedades 
+para customizar o comportamento dos widgets. Existem vários widgets para diversos fins e com diversas opções de customização disponíveis.
 
 ## Como Usar
 Para utilizar um widget do BGForce:
