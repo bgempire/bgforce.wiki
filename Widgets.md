@@ -86,3 +86,9 @@ As animações disponíveis são: `SlideL`, `SlideR`, `ScaleV`, `ScaleH` e `Arc`
     - Pode ser um booleano literal ou uma string com uma expressão em Python. Por exemplo: `config["Fullscreen"] == True`.
     - Não tem efeito se adicionado em `database/Gui.json` ou `database/Styles.json`, apenas funciona caso adicionado como propriedade na instância do widget.
 - **Tipo:** bool ou str
+
+### Group
+- Nome do grupo de widgets ao qual essa instância pertence. Pode ser qualquer valor em string.
+    - É usado pelo operador `UpdateGui` para atualizar apenas widgets que pertencem a determinado grupo.
+    - Não tem efeito se adicionado em `database/Gui.json` ou `database/Styles.json`, apenas funciona caso adicionado como propriedade na instância do widget.
+- **Tipo:** str
