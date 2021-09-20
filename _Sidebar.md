@@ -4,6 +4,7 @@
 - [Arquitetura Granular](https://github.com/bgempire/bgforce/wiki/Arquitetura-Granular)
 - [Estrutura do Framework](https://github.com/bgempire/bgforce/wiki/Estrutura-do-Framework)
 - [Componentes](https://github.com/bgempire/bgforce/wiki/Componentes)
+- [Operadores](https://github.com/bgempire/bgforce/wiki/Operadores)
 - [Widgets](https://github.com/bgempire/bgforce/wiki/Widgets)
     - [Widgets Clicáveis](https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis)
     - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel)
