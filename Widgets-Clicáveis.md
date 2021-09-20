@@ -45,3 +45,34 @@ Um comando com um valor iniciado com `[` ou `(` será interpretado como uma coor
 cena do widget em questão para a posição `[x, y]` definida.
 
 ![](https://github.com/bgempire/bgforce/raw/gh-pages/img/wiki-referencia-command-camera.png)
+
+## Propriedades
+Abaixo estão listadas as propriedade comuns entre os widgets clicáveis.
+
+### TransitionOnClick
+- Especifica se o widget deve disparar as animações de transição ao ser clicado.
+- **Tipo:** bool
+
+### Offset
+- Deslocamento `[x, y]` do elemento clicável em relação ao centro da instância. Exemplo: `[0.5, -0.5]`.
+- **Tipo:** [float, float]
+
+### Size
+- Fator de escala `[x, y]` do elemento clicável. Exemplo: `[1.5, 2.0]`.
+- **Tipo:** [float, float]
+
+### ColorNormal
+- Cor `[r, g, b, a]` do elemento clicável quando o mouse não está por cima deste. Por exemplo, vermelho é: `[1.0, 0.0, 0.0, 1.0]`.
+- **Tipo:** [float, float, float, float]
+
+### ColorClick
+- Cor `[r, g, b, a]` do elemento clicável quando o mouse está clicando neste. Por exemplo, verde é: `[0.0, 1.0, 0.0, 1.0]`.
+- **Tipo:** [float, float, float, float]
+
+### ColorHover
+- Cor `[r, g, b, a]` do elemento clicável quando o mouse está por cima deste. Por exemplo, azul é: `[0.0, 0.0, 1.0, 1.0]`.
+- **Tipo:** [float, float, float, float]
+
+### ColorDisabled
+- Cor `[r, g, b, a]` do elemento clicável quando a propriedade `Enabled` fo widget é falsa. Por exemplo, branco meio transparente é: `[1.0, 1.0, 1.0, 0.5]`.
+- **Tipo:** [float, float, float, float]
