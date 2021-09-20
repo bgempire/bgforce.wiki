@@ -9,7 +9,7 @@ principal do jogo para uso.
 A cena `ScnManager` é o gerenciador principal do BGForce. Apenas através do uso dela que podemos 
 utilizar os recursos de:
 
-- Execução de operadores
+- [Execução de operadores](https://github.com/bgempire/bgforce/wiki/Operadores)
 - Troca de contextos
 - Reprodução de música e efeitos sonoros
 
