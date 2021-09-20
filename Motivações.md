@@ -1,3 +1,4 @@
+## O Problema dos Monólitos
 A maioria dos projetos desenvolvidos no Blender Game Engine e UPBGE tem uma abordagem de monólito, isto é, tem todos os 
 seus dados embutidos em um único arquivo blend, incluindo cenas, grupos, texturas, sons, scripts, etc. Essa abordagem é 
 aceitável para projetos pequenos e feitos por uma única pessoa, mas torna extremamente difícil trabalhar em equipe ou em 
@@ -10,6 +11,7 @@ arquivos blends são binários não há como versionar apenas a parte que foi al
 texto), e nesse caso o arquivo blend inteiro será versionado, criando assim um histórico que não permitirá o uso do 
 potencial real do sistema de versionamento.
 
+## Arquitetura Granular
 O contraponto da abordagem de monólito no desenvolvimento em BGE e UPBGE é a arquitetura granular. Neste caso, ao invés de 
 termos todos os dados embutidos em um único arquivo blend, teremos todos os dados que pudermos (e for conveniente) separar 
 guardados em arquivos externos. Desta forma, scripts, texturas e sons ficarão em arquivos externos em 100% das vezes (o que 
