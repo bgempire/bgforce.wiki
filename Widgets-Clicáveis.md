@@ -1,4 +1,4 @@
-Um **widget clicável** é um controle que permite a execução de comandos] ao ser clicado.
+Um **widget clicável** é um controle que permite a execução de comandos ao ser clicado.
 Todos os widgets, com exceção da [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel), 
 são clicáveis, e isso inclui:
 
