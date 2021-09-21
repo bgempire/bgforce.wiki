@@ -91,7 +91,6 @@ O arquivo `LibBgf.blend` contém todos os grupos e cenas necessários para o fun
     - GuiButton
     - GuiCheckbox
     - GuiIconButton
-    - GuiImage
     - GuiInput
     - GuiLabel
     - GuiList
