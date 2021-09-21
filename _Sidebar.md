@@ -1,6 +1,6 @@
 # Índice
 
-- [Introdução](https://github.com/bgempire/bgforce/wiki/Home)
+- [Home](https://github.com/bgempire/bgforce/wiki/Home)
 - [Motivações](https://github.com/bgempire/bgforce/wiki/Motivações)
 - [Estrutura](https://github.com/bgempire/bgforce/wiki/Estrutura)
 - [Componentes](https://github.com/bgempire/bgforce/wiki/Componentes)
