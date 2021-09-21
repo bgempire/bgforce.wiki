@@ -2,7 +2,7 @@
 
 **GuiButtons** são a espécie mais básica de widgets clicáveis, e portanto são capazes de executar comandos ao serem clicados.
 
-# Propriedades
+## Propriedades
 Eles são o elemento clicável mais básico, portanto não possuem propriedades únicas. 
 Consulte as seguintes páginas para a referência de suas propriedades.
 - [Widgets Clicáveis][1] 
