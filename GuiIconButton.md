@@ -1,5 +1,5 @@
 **GuiIconButtons** são widgets clicáveis capazes de executar comandos. São semelhantes aos [**GuiButtons**][3], 
-com o adicional de terem uma propriedade que permite a alteração de seu ícone 
+com o adicional de terem propriedades que permite a alteração de seu ícone 
 (definido na textura `textures/gui/IconButtonIcons.png`). Eles são compostos por um [widget clicável][1] e um 
 elemento de [GuiLabel][2], sendo ambos personalizáveis em suas respectivas propriedades.
 
