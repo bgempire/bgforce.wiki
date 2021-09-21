@@ -5,8 +5,5 @@
 ## Propriedades
 Eles são o elemento clicável mais básico, portanto não possuem propriedades únicas. 
 Consulte as seguintes páginas para a referência de suas propriedades.
-- [Widgets Clicáveis][1] 
-- [GuiLabel][2] 
-
-[1]: https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis
-[2]: https://github.com/bgempire/bgforce/wiki/GuiLabel
+- [Widgets Clicáveis](https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis#propriedades) 
+- [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel#propriedades)
