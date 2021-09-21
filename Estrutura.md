@@ -85,17 +85,17 @@ A pasta `textures/gui` contém as texturas dos widgets de interface de usuário.
 as texturas existentes para criar seu próprio tema de interface de usuário.
 
 ## LibBgf.blend
-O arquivo `LibBgf.blend` contém todos os grupos e cenas necessários para o funcionamento do framework. Nele se encontram:
+O arquivo `LibBgf.blend` contém todos os grupos e componentes (cenas) necessários para o funcionamento do framework. Nele se encontram:
 
-- Grupos de widgets de interface de usuário
-    - GuiButton
-    - GuiCheckbox
-    - GuiIconButton
-    - GuiInput
-    - GuiLabel
-    - GuiList
-    - GuiMeshButton
-- Cenas de funcionalidades gerais
+- Grupos de [widgets](https://github.com/bgempire/bgforce/wiki/Widgets) de interface de usuário
+    - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel)
+    - [GuiButton](https://github.com/bgempire/bgforce/wiki/GuiButton)
+    - [GuiCheckbox](https://github.com/bgempire/bgforce/wiki/GuiCheckbox)
+    - [GuiIconButton](https://github.com/bgempire/bgforce/wiki/GuiIconButton)
+    - [GuiInput](https://github.com/bgempire/bgforce/wiki/GuiInput)
+    - [GuiList](https://github.com/bgempire/bgforce/wiki/GuiList)
+    - [GuiMeshButton](https://github.com/bgempire/bgforce/wiki/GuiMeshButton)
+- [Componentes](https://github.com/bgempire/bgforce/wiki/Componentes) de funcionalidades gerais
     - ScnManager (gerenciador do BGForce)
     - ScnMouseCursor (cursor do mouse personalizável)
 
