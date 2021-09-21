@@ -12,6 +12,7 @@ utilizar os recursos de:
 - [Execução de operadores](https://github.com/bgempire/bgforce/wiki/Operadores)
 - Troca de contextos
 - Reprodução de música e efeitos sonoros
+- Transições de fade in/out de música e cenas
 
 A cena `ScnManager` **deve ser a cena ativa no arquivo blend principal do jogo**, e a partir dela as definições 
 de contextos do jogo serão obedecidas, adicionando e removendo outras cenas automaticamente e podendo executar 
