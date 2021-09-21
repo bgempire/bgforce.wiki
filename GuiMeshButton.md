@@ -9,10 +9,10 @@ as seguintes páginas para referência de outras propriedades que este widget su
 - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel#propriedades)
 
 ### Mesh
-Nome da malha que será definida para este widget. A malha deve estar presente na mesma cena que este widget, podendo 
+- Nome da malha que será definida para este widget. A malha deve estar presente na mesma cena que este widget, podendo 
 estar em um objeto numa camada oculta ou não.
 
-**Tipo:** str
+- **Tipo:** str
 
 [1]: https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis
 [2]: https://github.com/bgempire/bgforce/wiki/GuiButton
