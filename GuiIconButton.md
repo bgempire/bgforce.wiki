@@ -10,9 +10,24 @@ as seguintes páginas para referência de outras propriedades que este widget su
 - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel#propriedades)
 
 ### Icon
-Número de índice que representa um ícone presente na textura `textures/gui/IconButtonIcons.png`.
+- Número de índice que representa um ícone presente na textura `textures/gui/IconButtonIcons.png`.
+- **Tipo:** int (de 1 a 25)
 
-**Tipo:** int (de 1 a 25)
+### IconColor
+- Cor `[r, g, b, a]` do elemento de ícone. Por exemplo, vermelho é: `[1.0, 0.0, 0.0, 1.0]`.
+- **Tipo:** [float, float, float, float]
+
+### IconRotation
+- Rotação do ícone em graus.
+- **Tipo:** int
+
+### IconOffset
+- Deslocamento `[x, y]` do elemento de ícone em relação ao centro da instância. Exemplo: `[0.5, -0.5]`.
+- **Tipo:** [float, float]
+
+### IconSize
+- Fator de escala `[x, y]` do elemento de ícone. Exemplo: `[1.5, 2.0]`.
+- **Tipo:** [float, float]
 
 [1]: https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis
 [2]: https://github.com/bgempire/bgforce/wiki/GuiLabel
