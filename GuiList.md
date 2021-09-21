@@ -24,7 +24,11 @@ Por padrão, as listas serão exibidas em sua ordem original. Caso `Sort` seja v
 
 ### Target
 Expressão representando o alvo que este widget deve alterar. Por exemplo: uma propriedade `Target` com valor 
-`config["Resolution"]` irá alterar a resolução nas configurações a cada clique de acordo com o valor mostrado.
+`config["Resolution"]` irá alterar a resolução nas configurações a cada clique de acordo com o valor mostrado. 
+
+A propriedade `Target` suporta o modificador `!` como prefixo, assegurando que o alvo será criado caso este 
+não exista. Por exemplo, uma propriedade `Target` com valor `!config["NovoValor"]` criará a propriedade `NovoValor` 
+caso esta já não exista em `config`.
 
 **Tipo:** str
 
