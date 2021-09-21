@@ -8,6 +8,7 @@
 - [Operadores](https://github.com/bgempire/bgforce/wiki/Operadores)
     - [Operadores Padrão](https://github.com/bgempire/bgforce/wiki/Operadores-Padrão)
     - [Operadores Customizados](https://github.com/bgempire/bgforce/wiki/Operadores-Customizados)
+- [Variáveis](https://github.com/bgempire/bgforce/wiki/Variáveis)
 - [Widgets](https://github.com/bgempire/bgforce/wiki/Widgets)
     - [Widgets Clicáveis](https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis)
     - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel)
