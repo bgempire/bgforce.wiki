@@ -4,8 +4,10 @@ com o adicional de terem uma propriedade que permite a alteração de seu ícone
 elemento de [GuiLabel][2], sendo ambos personalizáveis em suas respectivas propriedades.
 
 ## Propriedades
-Abaixo está listada a propriedade única deste widget. Consulte a página de [Widgets Clicáveis][1] e [GuiLabel][2] 
-para referência de suas outras propriedades.
+Abaixo está listada a propriedade única deste widget. Este widget é composto por outros widgets, portanto consulte 
+as seguintes páginas para a referência de outras propriedades que este widget suporta.
+- [Widgets Clicáveis](https://github.com/bgempire/bgforce/wiki/Widgets-Clicáveis#propriedades) 
+- [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel#propriedades)
 
 ### Icon
 Número de índice que representa um ícone presente na textura `textures/gui/IconButtonIcons.png`.
