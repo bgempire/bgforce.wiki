@@ -1,6 +1,7 @@
-Os operadores padrão são aqueles que já estão disponíveis para uso no BGForce. Lembre-se de que, com exceção do operador 
-`UpdateGui`, todos os outros operadores necessitam do componente [`ScnManager`](https://github.com/bgempire/bgforce/wiki/Componentes) 
-ativo no jogo para serem executados.
+Os operadores padrão são aqueles que já estão disponíveis para uso no BGForce. 
+
+**Importante:** Com exceção do operador `UpdateGui`, todos os outros operadores necessitam do componente 
+[`ScnManager`](https://github.com/bgempire/bgforce/wiki/Componentes) ativo no jogo para serem executados.
 
 ## Referência
 
