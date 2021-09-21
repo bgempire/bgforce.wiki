@@ -1,5 +1,5 @@
 Os operadores customizados são funções que o usuário desenvolve por conta própria e configura para serem executadas 
-através do disparo de uma mensagem, semelhante ao uso dos operadores padrão.
+através do disparo de uma mensagem, semelhante ao uso dos [operadores padrão](https://github.com/bgempire/bgforce/wiki/Operadores-Padrão).
 
 **Importante:** Todos os operadores customizados necessitam do componente 
 [`ScnManager`][1] ativo no jogo para serem executados.
