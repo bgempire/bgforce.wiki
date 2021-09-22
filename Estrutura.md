@@ -59,7 +59,7 @@ O script `scripts/operators.py` permite que funções sejam facilmente executada
 livre para editar este arquivo à vontade **contanto que não remova a declaração do dicionário `OPERATORS`**. 
 O dicionário `OPERATORS` deve conter o padrão `"NomeDoOperador" : funcaoEmPython`, e a partir disso será possível 
 executar as funções através de uma mensagem como `NomeDoOperador:Argumentos`. Veja mais em 
-[Operadores Customizados](https://github.com/bgempire/bgforce/wiki/Operadores-Customizados)
+[Operadores Customizados](https://github.com/bgempire/bgforce/wiki/Operadores-Customizados).
 
 ## sounds
 A pasta `sounds` contém os sons utilizados no jogo. Ao iniciar o jogo, a lista de todos os sons dentro 
