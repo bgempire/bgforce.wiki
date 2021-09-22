@@ -89,14 +89,7 @@ as texturas existentes para criar seu próprio tema de interface de usuário.
 O arquivo `LibBgf.blend` contém todos os grupos e componentes (cenas) necessários para o funcionamento do framework. Nele se encontram:
 
 - Grupos de [widgets](https://github.com/bgempire/bgforce/wiki/Widgets) de interface de usuário
-    - [GuiLabel](https://github.com/bgempire/bgforce/wiki/GuiLabel)
-    - [GuiButton](https://github.com/bgempire/bgforce/wiki/GuiButton)
-    - [GuiCheckbox](https://github.com/bgempire/bgforce/wiki/GuiCheckbox)
-    - [GuiIconButton](https://github.com/bgempire/bgforce/wiki/GuiIconButton)
-    - [GuiInput](https://github.com/bgempire/bgforce/wiki/GuiInput)
-    - [GuiList](https://github.com/bgempire/bgforce/wiki/GuiList)
-    - [GuiMeshButton](https://github.com/bgempire/bgforce/wiki/GuiMeshButton)
-- [Componentes](https://github.com/bgempire/bgforce/wiki/Componentes) de funcionalidades gerais
+- Cenas de [componentes](https://github.com/bgempire/bgforce/wiki/Componentes)
     - ScnManager (gerenciador do BGForce)
     - ScnMouseCursor (cursor do mouse personalizável)
 
